@@ -88,7 +88,11 @@ Universidade Federal de Uberlândia (UFU)
 
 - **[Crypto-bot](https://github.com/VRossi18/bot-crypto)**
   *NodeJs, Crypto Market*
-  Automated purchase and selling of crypto coins
+  Automated purchase and selling of crypto coins.
+
+- **[Linguire]**
+  *Unreal*
+  3D action RPG
 
 ## Tools & Technologies
 
